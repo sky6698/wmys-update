@@ -4,13 +4,13 @@
   "build": 309,
   "minBuild": 280,
   "publishedAt": "2026-12-04",
-  "notes": "0.3.177+309：详情页换源自动续播（从观看记录恢复集数+进度、集名对不上按集号对位）；多线路100+集播放卡顿修复（sources实例级缓存）；组件下载进度数字来回跳修复。内核增量更新，用户数据不动。",
+  "notes": "0.3.177+309：详情页换源自动续播（从观看记录恢复集数+进度、集名对不上按集号对位）；多线路100+集播放卡顿修复（sources实例级缓存）；组件下载进度数字来回跳修复；检查更新遇 HTML 假成功自动跳过无效线路。内核增量更新，用户数据不动。",
   "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/309/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6519195,
-      "md5": "399efe6a5c310d62959188d5e5af2c35"
+      "size": 6519343,
+      "md5": "b5ca01cd9b26a6173acd92ec10379a18"
     }
   },
   "deltas": {
