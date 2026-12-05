@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.177+311",
-  "build": 311,
+  "latest": "0.3.177+312",
+  "build": 312,
   "minBuild": 280,
   "publishedAt": "2026-12-05",
-  "notes": "0.3.177+311：修复更新成功后重启反复弹「更新已下载」死循环（已落地则清 pending，不再误弹）；点立即安装显示安装进度、更新成功自动重启；检查更新遇 HTML 假成功自动跳过无效线路；详情页换源自动续播；多线路100+集播放卡顿修复；组件下载进度数字不再来回跳。内核增量更新，用户数据不动。",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/311/",
+  "notes": "0.3.177+312：修复 Gitee raw 订阅 bundle 偷回 gzip 导致 Sky-Node / 无名TV-Node线路 同步失败；下载器自动解包并按未压缩内容校验，gzip 响应不再续传脏 .part。内核增量更新，用户数据不动。",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/312/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6522556,
-      "md5": "7a2a3008fc4d6f3252f19b4aeb93d2e7"
+      "size": 6523449,
+      "md5": "d54c7c5598e5706657d568d21cb7b2a0"
     }
   },
   "deltas": {
@@ -33,6 +33,9 @@
       "kernel"
     ],
     "310": [
+      "kernel"
+    ],
+    "311": [
       "kernel"
     ]
   }
