@@ -4,7 +4,7 @@
   "build": 312,
   "minBuild": 280,
   "publishedAt": "2026-12-05",
-  "notes": "0.3.177+312：修复 Gitee raw 订阅 bundle 偷回 gzip 导致 Sky-Node / 无名TV-Node线路 同步失败；下载器自动解包并按未压缩内容校验，gzip 响应不再续传脏 .part。内核增量更新，用户数据不动。",
+  "notes": "修复 Node订阅源同步失败问题",
   "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/312/",
   "packs": {
     "kernel": {
