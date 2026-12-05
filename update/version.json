@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.177+310",
-  "build": 310,
+  "latest": "0.3.177+311",
+  "build": 311,
   "minBuild": 280,
   "publishedAt": "2026-12-05",
-  "notes": "0.3.177+310：点立即安装后显示安装进度、更新成功自动重启；检查更新遇 HTML 假成功自动跳过无效线路；详情页换源自动续播；多线路100+集播放卡顿修复（sources 实例缓存）；组件下载进度数字不再来回跳。内核增量更新，用户数据不动。",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/310/",
+  "notes": "0.3.177+311：修复更新成功后重启反复弹「更新已下载」死循环（已落地则清 pending，不再误弹）；点立即安装显示安装进度、更新成功自动重启；检查更新遇 HTML 假成功自动跳过无效线路；详情页换源自动续播；多线路100+集播放卡顿修复；组件下载进度数字不再来回跳。内核增量更新，用户数据不动。",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/311/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6522315,
-      "md5": "3a61c93d921299afe7317a22757640ba"
+      "size": 6522556,
+      "md5": "7a2a3008fc4d6f3252f19b4aeb93d2e7"
     }
   },
   "deltas": {
@@ -30,6 +30,9 @@
       "kernel"
     ],
     "309": [
+      "kernel"
+    ],
+    "310": [
       "kernel"
     ]
   }
