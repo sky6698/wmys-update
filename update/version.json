@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.177+312",
-  "build": 312,
+  "latest": "0.3.178+313",
+  "build": 313,
   "minBuild": 280,
-  "publishedAt": "2026-12-05",
-  "notes": "修复 Node订阅源同步失败问题",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/312/",
+  "publishedAt": "2026-12-12",
+  "notes": "优化直播起播速度与播放流畅度",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/313/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6523449,
-      "md5": "d54c7c5598e5706657d568d21cb7b2a0"
+      "size": 6534421,
+      "md5": "de162d91415eaee23e2eb657d8bed5a4"
     }
   },
   "deltas": {
@@ -36,6 +36,9 @@
       "kernel"
     ],
     "311": [
+      "kernel"
+    ],
+    "312": [
       "kernel"
     ]
   }
