@@ -1,0 +1,24 @@
+{
+  "plugins": [
+    {
+      "id": "com.wmys.live.quanneng",
+      "name": "全能直播",
+      "version": "3.2.1",
+      "dir": "quanneng-live",
+      "file": "quanneng-live-3.2.1.zip",
+      "description": "央视/卫视直播源，含央视频新接口直连线路，起播快、线路全。",
+      "author": "网络整理",
+      "size": 1489357
+    },
+    {
+      "id": "com.wmys.live.yspjce",
+      "name": "央卫高清",
+      "version": "2.2.1",
+      "dir": "ysp-jce",
+      "file": "ysp-jce-2.2.1.zip",
+      "description": "央视+卫视共 63 个高清频道直播源。",
+      "author": "网络整理",
+      "size": 813276
+    }
+  ]
+}
