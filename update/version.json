@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.178+313",
-  "build": 313,
+  "latest": "0.3.184+319",
+  "build": 319,
   "minBuild": 280,
-  "publishedAt": "2026-12-12",
-  "notes": "优化直播起播速度与播放流畅度",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/313/",
+  "publishedAt": "2026-12-17",
+  "notes": "插件页加已安装/插件市场分页，精简插件说明，修插件市场清单拉取失败，全能直播简介更新。",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/319/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6534421,
-      "md5": "de162d91415eaee23e2eb657d8bed5a4"
+      "size": 6560557,
+      "md5": "4ec09cb72a0e32abf9bae2d8d589c029"
     }
   },
   "deltas": {
@@ -39,6 +39,9 @@
       "kernel"
     ],
     "312": [
+      "kernel"
+    ],
+    "313": [
       "kernel"
     ]
   }
