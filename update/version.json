@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.186+321",
-  "build": 321,
+  "latest": "0.3.188+323",
+  "build": 323,
   "minBuild": 280,
-  "publishedAt": "2026-12-19",
-  "notes": "组件下载关闭设置窗口后仍会在后台继续安装并自动启用订阅；点播和直播播放器右上角新增“信息”和“投屏”按钮，并随控制栏显示或隐藏。",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/321/",
+  "publishedAt": "2026-12-20",
+  "notes": "修复自动换源时偶发整窗黑屏的问题；橘汁等源里没有后缀的视频直链现在可以正常播放，不再被误判而自动切走。",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/323/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6607894,
-      "md5": "105d394e2a9bd461dd725b161f3f73de"
+      "size": 6607911,
+      "md5": "195fd40e2506be9fcc574656cc03d50d"
     }
   },
   "deltas": {
@@ -45,6 +45,9 @@
       "kernel"
     ],
     "319": [
+      "kernel"
+    ],
+    "321": [
       "kernel"
     ]
   }
