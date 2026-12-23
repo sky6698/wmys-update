@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.188+323",
-  "build": 323,
+  "latest": "0.3.199+334",
+  "build": 334,
   "minBuild": 280,
-  "publishedAt": "2026-12-20",
-  "notes": "修复自动换源时偶发整窗黑屏的问题；橘汁等源里没有后缀的视频直链现在可以正常播放，不再被误判而自动切走。",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/323/",
+  "publishedAt": "2026-12-24",
+  "notes": "海报模式新增大海报自动轮播和播放按钮，海报本地缓存后启动首帧即可显示；支持相对路径 jar 订阅。",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/334/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6607911,
-      "md5": "195fd40e2506be9fcc574656cc03d50d"
+      "size": 6627251,
+      "md5": "d9e827559b2c78fe04f12dcceb8791cb"
     }
   },
   "deltas": {
@@ -48,6 +48,9 @@
       "kernel"
     ],
     "321": [
+      "kernel"
+    ],
+    "323": [
       "kernel"
     ]
   }
