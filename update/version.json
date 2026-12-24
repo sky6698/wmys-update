@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "latest": "0.3.199+334",
-  "build": 334,
+  "latest": "0.3.200+335",
+  "build": 335,
   "minBuild": 280,
   "publishedAt": "2026-12-24",
-  "notes": "海报模式新增大海报自动轮播和播放按钮，海报本地缓存后启动首帧即可显示；支持相对路径 jar 订阅。",
-  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/334/",
+  "notes": "修复站点包更新时启动一直停在「正在启动Node 服务」的问题，现在会直接进入界面，更新在后台完成。",
+  "downloadBase": "https://raw.githubusercontent.com/sky6698/wmys-update/main/update/335/",
   "packs": {
     "kernel": {
       "file": "wmys-kernel.zip",
-      "size": 6627251,
-      "md5": "d9e827559b2c78fe04f12dcceb8791cb"
+      "size": 6627437,
+      "md5": "c2bec672ae1c1a77815976213475964e"
     }
   },
   "deltas": {
@@ -51,6 +51,9 @@
       "kernel"
     ],
     "323": [
+      "kernel"
+    ],
+    "334": [
       "kernel"
     ]
   }
