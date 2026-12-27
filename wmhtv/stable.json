@@ -1,29 +1,29 @@
 {
-  "name": "5.6.1-20261227",
+  "name": "5.6.1-202612280742",
   "versionName": "5.6.1",
   "code": 561,
-  "publishedAt": "2026-12-27",
-  "notes": "### 更新内容\n\n- 更新页面改为窗口式：设置 → 关于 打开，版本下方仅在有更新时显示更新内容\n- 移除「我已知悉」按钮与免责声明文字，检查更新按钮上方显示下载进度\n- 进入软件并加载完数据后自动检查新版本并自动下载\n- 点击「检查更新」立即开始下载；关闭更新窗口后下载在后台继续\n- 下载完成后弹出更新提示，可立即安装或稍后安装\n- 更新来源切换至 GitHub wmys-update 仓库",
+  "publishedAt": "2026-12-28",
+  "notes": "### 更新内容\n\n- 更新页面改为窗口式：设置 → 关于 打开，版本下方仅在有更新时显示更新内容\n- 移除「我已知悉」按钮与免责声明文字，检查更新按钮上方显示下载进度\n- 进入软件并加载完数据后自动检查新版本并自动下载\n- 点击「检查更新」立即开始下载；关闭更新窗口后下载在后台继续\n- 下载完成后弹出更新提示，可立即安装或稍后安装\n- 更新来源切换至 GitHub wmys-update 仓库\n- 修复更新页面「更新内容」区域在下载进度刷新时上下跳动的问题",
   "files": {
     "leanback-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-tv-arm64-5.6.1.apk",
-      "size": 191012297,
-      "sha256": "9bffcf5eae0d189c1c7996604a04c4ed6456bdfcfdf205ba20dc02ef4c65393d"
+      "size": 191012305,
+      "sha256": "22f93e577ae21f1fade0261bb8045b21bbac4f743c45dc3dd1c02ab6cb9cf604"
     },
     "leanback-armeabi_v7a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-tv-arm32-5.6.1.apk",
-      "size": 158308870,
-      "sha256": "d7d1c8aacab5c6ad32c45fb88fbb6bbd38ca6635eb83928b4a6eed69eaae2853"
+      "size": 158308878,
+      "sha256": "66c92dcbb649ad53d1b2c91e27cf8b0507e86313deb47fc15b089a01f0629d57"
     },
     "mobile-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-phone-arm64-5.6.1.apk",
-      "size": 191399493,
-      "sha256": "52ce49ab82a70b257e204dfe30e799754d4014a5525cfc2e1fa177c0854cd8cb"
+      "size": 191399497,
+      "sha256": "caefe1efd0d90d167dfeffee4d7e5b3fd87cb7c114ac4346fe7873b732d650ad"
     },
     "mobile-armeabi_v7a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-phone-arm32-5.6.1.apk",
-      "size": 158696066,
-      "sha256": "917765decb5a036462d3787c848a9abd78dcedf7f51700ec451240d1d0161c7c"
+      "size": 158696070,
+      "sha256": "b2d2fe8733a233e6dc8c247a2353b980cee04b84b912c39f6e1bac4b14036c1d"
     }
   }
 }
