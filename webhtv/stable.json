@@ -8,22 +8,22 @@
     "leanback-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-tv-arm64-5.6.1.apk",
       "size": 191011677,
-      "sha256": "ffa3558aab21df969cc91c53f2ce6b7ee954d98b714a304704e65ca6cd4e7440"
+      "sha256": "919ceaf10211de65fa37dc96d125714b56ef49cad9c3e14c8c1bb35ab7c7ac4b"
     },
     "leanback-armeabi_v7a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-tv-arm32-5.6.1.apk",
       "size": 158308250,
-      "sha256": "02a2bfcc8567c08f394302df0edad98bab5322476e77a4813052e094422c6f09"
+      "sha256": "c6a25cd27760f6d533d7a295258234035c210229fa9e98ed990612a024edadf8"
     },
     "mobile-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-phone-arm64-5.6.1.apk",
       "size": 191398857,
-      "sha256": "9e08457e014d31023df209ad2ea97758f60aa4e57b8f3623ce7b96faed6075bb"
+      "sha256": "d9d927c2f08ea7e6a9e40776f4bea5edddba55799a69be033dda952fbfe93ab9"
     },
     "mobile-armeabi_v7a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-phone-arm32-5.6.1.apk",
       "size": 158695430,
-      "sha256": "cb6180a9b086611b7269a2d8bbd3998cdffdcd69b18bb81bcfc9fe934a8e76e5"
+      "sha256": "cbbb5e00f7e49297b78cfb6613b6482fcdb17f8e3ea452fac5cccc4834f11801"
     }
   }
 }
