@@ -1,29 +1,29 @@
 {
-  "name": "5.6.1-202612280742",
-  "versionName": "5.6.1",
-  "code": 561,
+  "name": "5.6.2-202612281252",
+  "versionName": "5.6.2",
+  "code": 562,
   "publishedAt": "2026-12-28",
-  "notes": "### 更新内容\n\n- 更新页面改为窗口式：设置 → 关于 打开，版本下方仅在有更新时显示更新内容\n- 移除「我已知悉」按钮与免责声明文字，检查更新按钮上方显示下载进度\n- 进入软件并加载完数据后自动检查新版本并自动下载\n- 点击「检查更新」立即开始下载；关闭更新窗口后下载在后台继续\n- 下载完成后弹出更新提示，可立即安装或稍后安装\n- 更新来源切换至 GitHub wmys-update 仓库\n- 修复更新页面「更新内容」区域在下载进度刷新时上下跳动的问题",
+  "notes": "### 更新内容\n\n- 版本升级至 5.6.2（版本号 562）\n- 修复更新页面「更新内容」区域在下载进度刷新时上下跳动的问题\n- 修正更新清单版本标识，避免安装新包后仍提示更新",
   "files": {
     "leanback-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-tv-arm64-5.6.1.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-tv-arm64-5.6.2.apk",
       "size": 191012305,
-      "sha256": "22f93e577ae21f1fade0261bb8045b21bbac4f743c45dc3dd1c02ab6cb9cf604"
+      "sha256": "218384c6f8729f5300039e914420c428f3f4b89430998c503d559053a5e50bc0"
     },
     "leanback-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-tv-arm32-5.6.1.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-tv-arm32-5.6.2.apk",
       "size": 158308878,
-      "sha256": "66c92dcbb649ad53d1b2c91e27cf8b0507e86313deb47fc15b089a01f0629d57"
+      "sha256": "7fdca3cfe55763a9bf290a893024a56e2880e941f5b5afcb94fdb8f1168f44b3"
     },
     "mobile-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-phone-arm64-5.6.1.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-phone-arm64-5.6.2.apk",
       "size": 191399497,
-      "sha256": "caefe1efd0d90d167dfeffee4d7e5b3fd87cb7c114ac4346fe7873b732d650ad"
+      "sha256": "0c2aaaffc05226724b295677d6cb6fe55054123ad8b73202a81d2e2cca10ef82"
     },
     "mobile-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.1-20261227/webhtv-phone-arm32-5.6.1.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-phone-arm32-5.6.2.apk",
       "size": 158696070,
-      "sha256": "b2d2fe8733a233e6dc8c247a2353b980cee04b84b912c39f6e1bac4b14036c1d"
+      "sha256": "f3d2f3029e199bd7b7c8c4bb8c6befe6b43c05f37dfa389f31d5559087843a5e"
     }
   }
 }
