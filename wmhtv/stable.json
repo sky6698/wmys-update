@@ -1,29 +1,29 @@
 {
-  "name": "5.6.2-202612281336",
+  "name": "5.6.2-202612281846",
   "versionName": "5.6.2",
   "code": 562,
   "publishedAt": "2026-12-28",
-  "notes": "### 更新内容\n\n- 版本升级至 5.6.2（版本号 562）\n- 修复更新页面「更新内容」区域在下载进度刷新时上下跳动的问题\n- 修正更新清单版本标识，避免安装新包后仍提示更新\n- 更新下载遇到龟速加速源时自动切换下一个源，避免卡在慢速代理上",
+  "notes": "### 更新内容\n\n- 版本升级至 5.6.2（版本号 562）\n- 内置「福字红」背景图：电视版横图、手机版竖图，默认壁纸改为福字红\n- 修复更新页面「更新内容」区域在下载进度刷新时上下跳动的问题\n- 修正更新清单版本标识，避免安装新包后仍提示更新\n- 更新下载遇到龟速加速源时自动切换下一个源，避免卡在慢速代理上",
   "files": {
     "leanback-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-tv-arm64-5.6.2.apk",
-      "size": 191012305,
-      "sha256": "1f1b6feebec1e134d8762116fac083b2f1b238241415021442c0abcca3f1dc6d"
+      "size": 191214957,
+      "sha256": "f05ca47a59b768ae4621b0aa46cc94b39297de30399b3a7b2297c65859558b74"
     },
     "leanback-armeabi_v7a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-tv-arm32-5.6.2.apk",
-      "size": 158308878,
-      "sha256": "247b8a68b4f22adc33a3f7e382e2ab0b75d836c7463396f0a5d3ea9f6c5f452e"
+      "size": 158511530,
+      "sha256": "ec4be6024f906fcc095f02c2230bd66093e47b225e97fc9b102321714fb6de59"
     },
     "mobile-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-phone-arm64-5.6.2.apk",
-      "size": 191399497,
-      "sha256": "adc53a1fff25df3a6f0064a8a8a25020e308b9f8d844afe1bc92476860f5f611"
+      "size": 191596657,
+      "sha256": "f6888bfc1ce15fd73e77c3c7c19503e69d851407c02b2278dd3ea52df811ccc4"
     },
     "mobile-armeabi_v7a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.2-20261228/webhtv-phone-arm32-5.6.2.apk",
-      "size": 158696070,
-      "sha256": "a3fcea3c9e7cb2f9d0bcd782a22ae3c4105013ba7c92c4bf93c6415ddbab4f47"
+      "size": 158893230,
+      "sha256": "2f5b768e1c4427e38ae7adbf1409650c5b3b1dff1496d2fd7b29a395c6d647b9"
     }
   }
 }
