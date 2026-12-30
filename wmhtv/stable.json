@@ -3,7 +3,7 @@
   "versionName": "5.6.5",
   "code": 565,
   "publishedAt": "2026-12-30",
-  "notes": "### 更新内容\n\n- 版本升级至 5.6.5\n- 连点版本号 10 次可导入 4 条点播线路，并自动加载第一条\n- 默认壁纸改为「福字红」\n- 修复检测更新失败",
+  "notes": "### 更新内容\n\n- 版本升级至 5.6.5\n- 默认壁纸改为「福字红」\n- 修复检测更新失败",
   "files": {
     "leanback-arm64_v8a": {
       "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.5-20261230/wmhtv-tv-arm64-5.6.5.apk",
