@@ -6,22 +6,22 @@
   "notes": "### 更新内容\n\n- 版本升级至 5.6.3（版本号 563）\n- 修复「检测更新失败」：更新清单改为多加速源并行拉取，代理列表后台加载并内置兜底代理，超时放宽\n- 下载优先使用清单拉取成功的加速源，遇到龟速源自动切换下一个\n- 内置「福字红」背景图：电视版横图、手机版竖图，默认壁纸改为福字红",
   "files": {
     "leanback-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.3-20261228/webhtv-tv-arm64-5.6.3.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.3-20261228/wmhtv-tv-arm64-5.6.3.apk",
       "size": 191214957,
       "sha256": "15652df78bf83cb1b02690ef02408d27700de0c03427ab82f83f16625ac36abd"
     },
     "leanback-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.3-20261228/webhtv-tv-arm32-5.6.3.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.3-20261228/wmhtv-tv-arm32-5.6.3.apk",
       "size": 158511530,
       "sha256": "2110ff667d42483db08e33e563bf1ab4a4b28cedeeb2fd363acda64285a680b0"
     },
     "mobile-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.3-20261228/webhtv-phone-arm64-5.6.3.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.3-20261228/wmhtv-phone-arm64-5.6.3.apk",
       "size": 191596657,
       "sha256": "79bd78ea31d0dbb753c9d8af74b5c614bea4f0d4659eddfb557591d431651ad4"
     },
     "mobile-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/webhtv-v5.6.3-20261228/webhtv-phone-arm32-5.6.3.apk",
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.3-20261228/wmhtv-phone-arm32-5.6.3.apk",
       "size": 158893230,
       "sha256": "5826b825f531fbf388cb00d99e576ac672c55b51aedc7d27005623a356600212"
     }
