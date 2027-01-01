@@ -1,29 +1,29 @@
 {
-  "name": "5.6.7-202701011508",
-  "versionName": "5.6.7",
-  "code": 567,
+  "name": "1.0.1-202701012255",
+  "versionName": "1.0.1",
+  "code": 569,
   "publishedAt": "2027-01-01",
-  "notes": "### 更新内容\n\n- 版本升级至 5.6.7\n- 新增 wmtv 直播源，支持网页线路自动解析\n- 修复点播自带直播列表加载问题",
+  "notes": "### 更新内容\n\n- 版本号调整为 1.0.1\n- 优化 wmtv 直播频道表加载与自动更新\n- 优化直播播放体验",
   "files": {
     "leanback-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.7-20270101/wmhtv-tv-arm64-5.6.7.apk",
-      "size": 193122009,
-      "sha256": "48a0c2d90b5cc1938378b79e000fb52794e612445a6c81edb132e36c56727223"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v1.0.1-20270101/wmhtv-tv-arm64-1.0.1.apk",
+      "size": 193138505,
+      "sha256": "c40ac29f3636722af060df973a18a597bcdfefe90d77026cd5e4092d31cc07d4"
     },
     "leanback-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.7-20270101/wmhtv-tv-arm32-5.6.7.apk",
-      "size": 160385818,
-      "sha256": "86b5087524e6a18ad0d61fa7e86aed96b0ab8968cdbbb2dc2990ced84b530d51"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v1.0.1-20270101/wmhtv-tv-arm32-1.0.1.apk",
+      "size": 160402314,
+      "sha256": "5e7476bd182735fe3828c997ef4629f0cc10c9367077d31550329af4df40ac94"
     },
     "mobile-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.7-20270101/wmhtv-phone-arm64-5.6.7.apk",
-      "size": 193487325,
-      "sha256": "ba33c0ac9d88b06cfe2d9627e1503e62c046b08c64d19d52c409c19ba3dc672d"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v1.0.1-20270101/wmhtv-phone-arm64-1.0.1.apk",
+      "size": 193503705,
+      "sha256": "4ddd66198245a8dec7908b9aaecb1edebf05ed1e3434e3c5b91b5ac206c46593"
     },
     "mobile-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.7-20270101/wmhtv-phone-arm32-5.6.7.apk",
-      "size": 160751134,
-      "sha256": "1c26251fc5c71779725f85eaccce546ed0fae34a1b151d2eae7b24105b69414c"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v1.0.1-20270101/wmhtv-phone-arm32-1.0.1.apk",
+      "size": 160767514,
+      "sha256": "b12bd9132560e9bf0cb62e4c93bca6ceafef64eb31a2029efce291585794c8a2"
     }
   }
 }
