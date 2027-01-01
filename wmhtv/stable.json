@@ -1,29 +1,29 @@
 {
-  "name": "5.6.5-202612302251",
-  "versionName": "5.6.5",
-  "code": 565,
-  "publishedAt": "2026-12-30",
-  "notes": "### 更新内容\n\n- 版本升级至 5.6.5\n- 默认壁纸改为「福字红」\n- 修复检测更新失败",
+  "name": "5.6.6-202701011423",
+  "versionName": "5.6.6",
+  "code": 566,
+  "publishedAt": "2027-01-01",
+  "notes": "### 更新内容\n\n- 版本升级至 5.6.6\n- 新增 wmtv 直播源，支持网页线路自动解析\n- 修复点播自带直播列表加载问题",
   "files": {
     "leanback-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.5-20261230/wmhtv-tv-arm64-5.6.5.apk",
-      "size": 191216129,
-      "sha256": "2e62a6af4436abd819761c1d76310c4226e8ee561b5c1a624f4f1e473bd67e9c"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.6-20270101/wmhtv-tv-arm64-5.6.6.apk",
+      "size": 193122005,
+      "sha256": "ca0e24fc4273403f74644ccc60f6547f4daab1d0a173b50276dbbb71ddb2f2e8"
     },
     "leanback-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.5-20261230/wmhtv-tv-arm32-5.6.5.apk",
-      "size": 158512702,
-      "sha256": "8f85e519561af778c338b0f61bade3820301f19487ee2485617871e7364e5894"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.6-20270101/wmhtv-tv-arm32-5.6.6.apk",
+      "size": 160385814,
+      "sha256": "9ceabef07d51ad3574a9936a9ab1c4ba4b8b71ddb114efca4a69866223898643"
     },
     "mobile-arm64_v8a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.5-20261230/wmhtv-phone-arm64-5.6.5.apk",
-      "size": 191597833,
-      "sha256": "753273ee4b2e88f6eb42379835ab9cfac9da586613cd7a3973c7515fb806a6af"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.6-20270101/wmhtv-phone-arm64-5.6.6.apk",
+      "size": 193487317,
+      "sha256": "ceb1f23e6878445e6b68fb592eb8d75016ac48d5d8b82a32d940b4d306801434"
     },
     "mobile-armeabi_v7a": {
-      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.5-20261230/wmhtv-phone-arm32-5.6.5.apk",
-      "size": 158894406,
-      "sha256": "48177919e95a3e7f35c2f6af0695a6ab56c11eedcbcc04311d0866b5a05ab09d"
+      "url": "https://github.com/sky6698/wmys-update/releases/download/wmhtv-v5.6.6-20270101/wmhtv-phone-arm32-5.6.6.apk",
+      "size": 160751126,
+      "sha256": "25600d04695043cc9d1650c76caf00df96a1bae37703df29238d8f325f2df7b7"
     }
   }
 }
